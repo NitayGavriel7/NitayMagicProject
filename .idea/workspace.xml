@@ -5,13 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="a61de7a3-2ef4-42a0-9f3f-d5699c43670d" name="Changes" comment="הוספת דפים">
-      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/templates/home.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/home.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/templates/login.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/login.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/templates/magic_zone.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/magic_zone.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/templates/recommendations.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/recommendations.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/templates/register.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/register.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/templates/tutorials.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/tutorials.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -36,12 +31,71 @@
     &quot;assignee&quot;: &quot;NitayGavriel7&quot;
   }
 }</component>
-  <component name="GithubPullRequestsUISettings">{
-  &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/NitayGavriel7/NitayMagicProject.git&quot;,
-    &quot;accountId&quot;: &quot;ea227615-10d8-4ad6-8687-74ee65328f85&quot;
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/NitayGavriel7/NitayMagicProject.git",
+    "accountId": "008c9c53-0c3f-44e6-8419-fb78b633bb26"
   }
-}</component>
+}]]></component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="9.16934995533388E-17" />
+      <entry key="MS500" value="0.0015932011234264965" />
+      <entry key="S2" value="0.9667022083895691" />
+      <entry key="S5" value="3.8982374083011706" />
+      <entry key="S10" value="6.755171467508779" />
+      <entry key="S30" value="12.328598124553599" />
+      <entry key="S60" value="15.399484923921174" />
+      <entry key="M2" value="17.46131215221618" />
+      <entry key="M5" value="18.919860776787182" />
+      <entry key="M10" value="19.448463553288246" />
+      <entry key="M15" value="19.629707071486035" />
+      <entry key="M30" value="19.813538837075214" />
+      <entry key="H1" value="19.906438146040134" />
+      <entry key="H2" value="19.95313592787521" />
+      <entry key="H4" value="19.976547136629737" />
+      <entry key="D1" value="19.996088293268144" />
+      <entry key="W1" value="19.99944111378045" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000044017236405" />
+      <entry key="S5" value="1.0072019335318827" />
+      <entry key="S10" value="1.0848642064234546" />
+      <entry key="S30" value="1.4394487007615169" />
+      <entry key="S60" value="1.662909270384354" />
+      <entry key="M2" value="1.8141924037869392" />
+      <entry key="M5" value="1.9210661427725788" />
+      <entry key="M10" value="1.959721909082302" />
+      <entry key="M15" value="1.9729643763133473" />
+      <entry key="M30" value="1.9863895662025968" />
+      <entry key="H1" value="1.9931714686813131" />
+      <entry key="H2" value="1.9965798857499142" />
+      <entry key="H4" value="1.9982884782215584" />
+      <entry key="D1" value="1.9997145427331506" />
+      <entry key="W1" value="1.9999592154006387" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="7.733978313170141E-11" />
+      <entry key="MS500" value="0.011084915769028526" />
+      <entry key="S2" value="1.2776895055028044" />
+      <entry key="S5" value="4.529234263817405" />
+      <entry key="S10" value="7.618077638525094" />
+      <entry key="S30" value="13.669317564867344" />
+      <entry key="S60" value="17.006041292794116" />
+      <entry key="M2" value="19.244997698666012" />
+      <entry key="M5" value="20.8280689731811" />
+      <entry key="M10" value="21.401638217157938" />
+      <entry key="M15" value="21.598279620530136" />
+      <entry key="M30" value="21.797718808170355" />
+      <entry key="H1" value="21.898501362093363" />
+      <entry key="H2" value="21.949160819167936" />
+      <entry key="H4" value="21.9745579000378" />
+      <entry key="D1" value="21.995756519932208" />
+      <entry key="W1" value="21.999393711857948" />
+    </decayedShown>
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 5,
   &quot;fromUser&quot;: false
@@ -61,12 +115,19 @@
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
     "git-widget-placeholder": "master",
     "ignore.virus.scanning.warn.message": "true",
+    "junie.onboarding.icon.badge.shown": "true",
     "last_opened_file_path": "C:/NitayMagicProject",
     "list.type.of.created.stylesheet": "CSS",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "to.speed.mode.migration.done": "true"
   }
 }]]></component>
   <component name="RunManager">
@@ -103,7 +164,7 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-python-sdk-73a66231627c-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.10968.92" />
+        <option value="bundled-python-sdk-eff1e8def5f5-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.10315.174" />
       </set>
     </attachedChunks>
   </component>
