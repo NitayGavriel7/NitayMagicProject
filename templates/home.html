@@ -1,16 +1,57 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="he" dir="rtl">
 <head>
+    <link rel="stylesheet" href="{{url_for('static',filename='style.css')}}">
     <meta charset="UTF-8">
     <title>Title</title>
-    <a href="/magic_zone">מרחב הקסמים</a>
-    <a href="/tutorials">סרטוני לימוד</a>
-    <a href="/recommendations">המלצות</a>
-    <a href="/sign_up">הרשמה</a>
-    <a href="/login">כניסה</a>
 </head>
 <body>
-<h1>דף הבית</h1>
+<header class="navbar" dir="rtl">
+  <div class="navbar-container">
+
+    <!-- צד ימין: לוגו -->
+    <a href="/" class="navbar-logo">MindCode</a>
+
+    <!-- מרכז: קישורי הניווט -->
+    <nav class="navbar-links">
+      <a href="/" class="nav-link active">דף הבית</a>
+      <a href="/magic_zone" class="nav-link">מרחב הקסמים</a>
+      <a href="/tutorials" class="nav-link">סרטוני לימוד</a>
+      <a href="/recommendations" class="nav-link">
+        <span class="nav-icon">🪄</span> המלצות
+      </a>
+    </nav>
+
+    <!-- צד שמאל: כפתור כניסה / הרשמה מעוצב -->
+    <div class="navbar-auth">
+      <a href="/login" class="auth-link">כניסה</a>
+      <span class="auth-divider">/</span>
+      <a href="/sign_up" class="auth-link">הרשמה</a>
+    </div>
+
+  </div>
+</header>
+<section class="hero-section">
+  <img
+    src="{{ url_for('static', filename='images/backgroundImage.jpg') }}"
+    alt="MindCode Banner"
+    class="hero-bg-img">
+    <div class="hero-overlay"></div>
+    <section class="hero-content">
+        <h1 class="hero-title">
+            <span class="hero-brand">MindCode</span> | עולם הקסמים
+        </h1>
+        <p class="hero-subtitle">
+            משהו
+        </p>
+        <div class="hero-buttons">
+            <a href="/magic_zone" class="hero-btn btn-cyan">כניסה למתחם הקסמים ✨</a>
+            <a href="/recommendations" class="hero-btn btn-purple">✨ המלצות לקסמים</a>
+        </div>
+    </section>
+</section>
+
+
 
 </body>
 </html>
