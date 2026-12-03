@@ -18,9 +18,9 @@ def tutorials():
 def recommendations():
     return render_template('recommendations.html')
 
-@app.route('/register')
-def register():
-    return render_template('register.html')
+@app.route('/sign_up')
+def sign_up():
+    return render_template('sign_up.html')
 
 @app.route('/login')
 def login():
