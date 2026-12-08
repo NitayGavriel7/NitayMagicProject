@@ -14,8 +14,6 @@ form.addEventListener("submit", function(event) {
 
 
     // איפוס הודעה
-    messageDiv.innerText = "";
-    messageDiv.style.color = "red";
     clearErrors();
 
 
@@ -34,8 +32,6 @@ form.addEventListener("submit", function(event) {
 
 /* ===== פונקציות בדיקה ===== */
 function clearErrors(){
-    nameInput.classList.remove("error");
-    passwordInput.classList.remove("error");
     messageDiv.innerText = "";
     userError.innerText = "";
     passError.innerText = "";
@@ -89,15 +85,13 @@ function checkPassword() {
 
 
 function togglePassword(){
-    let passwordInput = document.getElementById("password");
-    let toggleBtn = document.getElementById("toggleBtn");
     if (passwordInput.type === "password") {
         passwordInput.type = "text";
-        toggleBtn.innerText = "🙈";
+        toggleBtn.innerText = "הסתר";
     }
     else {
         passwordInput.type = "password";
-        toggleBtn.innerText = "👁️";
+        toggleBtn.innerText = "הצג";
     }
 
 
@@ -105,5 +99,5 @@ function togglePassword(){
 form.addEventListener("reset", function() {
     clearErrors();
     passwordInput.type = "password";
-    toggleBtn.innerText = "👁️";
+    toggleBtn.innerText = "הצג";
 });

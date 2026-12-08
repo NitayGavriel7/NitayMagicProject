@@ -1,9 +1,8 @@
 <!DOCTYPE html>
-<html lang="en">
+<html dir="rtl" lang="he">
 <head>
     <meta charset="UTF-8">
-    <title>Title</title>
-    <link rel="stylesheet" href="{{ url_for('static', filename='sign_up.css') }}">
+    <title>הרשמה לאתר</title>
 </head>
 <body>
     <a href="/">דף הבית</a>
@@ -15,34 +14,44 @@
 
 <h2>טופס הרשמה</h2>
 <form id="registerForm">
-    <label for="fullName">שם:</label>
-    <input type="text" id="fullName">
+
+    <table>
+        <tr>
+            <td><label for="username">שם משתמש:</label></td>
+            <td><input type="text" id="username"></td>
+            <td><span id="userError" style="color: red;"></span></td>
+        </tr>
+        <tr>
+            <td><label for="password">סיסמה:</label></td>
+            <td>
+                <input type="password" id="password">
+                <button type="button" id="toggleBtn" onclick="togglePassword()">הצג</button>
+            </td>
+            <td><span id="passError" style="color: red;"></span></td>
+        </tr>
+        <tr>
+            <td><label for="samePassword">אימות סיסמה:</label></td>
+            <td><input type="password" id="samePassword"></td>
+            <td><span id="samePassError" style="color: red;"></span></td>
+        </tr>
+        <tr>
+            <td><label for="firstName">שם פרטי:</label></td>
+            <td><input type="text" id="firstName"></td>
+            <td><span id="firstNameError" style="color: red;"></span></td>
+        </tr>
+        <tr>
+            <td><label for="lastName">שם משפחה:</label></td>
+            <td><input type="text" id="lastName"></td>
+            <td><span id="lastNameError" style="color: red;"></span></td>
+        </tr>
+    </table>
 
 
-    <label for="email">אימייל:</label>
-    <input type="text" id="email">
 
-
-    <label for="password">סיסמה:</label>
-    <input type="password" id="password">
-    <label for="chkbox"> הצג סיסמה </label>
-    <input type="checkbox" id="chkbox" onchange="togglePassword()">
-
-    <label for="samePassword">אישור סיסמה:</label>
-    <input type="password" id="samePassword">
-
-
-    <label for="birthDate">תאריך לידה:</label>
-    <input type="date" id="birthDate">
-
-    <label for="terms"> אני מאשר/ת את תנאי השימוש </label>
-    <input type="checkbox" id="terms">
-
-
-
-    <button type="submit">הרשמה</button>
-
-
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+    <div id="message"></div>
+    <p>נרשמת ? <a href="/login">לכניסה לחץ כאן</a></p>
 
 
 

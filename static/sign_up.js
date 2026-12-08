@@ -1,13 +1,18 @@
 const form = document.getElementById("registerForm");
 const messageDiv = document.getElementById("message");
+const userError = document.getElementById("userError");
+const passError = document.getElementById("passError");
+const samePassError = document.getElementById("samePassError");
+const firstNameError = document.getElementById("firstNameError");
+const lastNameError = document.getElementById("lastNameError");
 
 
-const nameInput = document.getElementById("fullName");
-const emailInput = document.getElementById("email");
+const nameInput = document.getElementById("username");
 const passwordInput = document.getElementById("password");
+const toggleBtn = document.getElementById("toggleBtn");
 const samePassword = document.getElementById("samePassword");
-const birthDateInput = document.getElementById("birthDate");
-const termsInput = document.getElementById("terms");
+const firstName = document.getElementById("firstName");
+const lastName = document.getElementById("lastName");
 
 
 form.addEventListener("submit", function(event) {
@@ -15,116 +20,131 @@ form.addEventListener("submit", function(event) {
 
 
     // איפוס הודעה
-    messageDiv.innerText = "";
-    messageDiv.style.color = "red";
     clearErrors();
 
 
     // בדיקה לפי פונקציות נפרדות
-    if (!checkName()) return;
-    if (!checkEmail()) return;
-    if (!checkPassword()) return;
-    if (!checkSamePassword()) return;
-    if (!checkAge()) return;
-    if (!agreementToTerms()) return;
+    let isUserValid = checkUserName();
+    let isPassValid = checkPassword();
+    let isSamePassValid = checkSamePassword();
+    let isFirstNameValid = checkName();
+    let isLastNameValid = checkLastName();
+    if(isUserValid && isPassValid && isSamePassValid && isFirstNameValid && isLastNameValid){
+        messageDiv.style.color = "green";
+        messageDiv.innerText = "✅ הנתונים תקינים, ההרשמה בוצעה בהצלחה!";
 
-    // אם הכול תקין
-    messageDiv.style.color = "green";
-    messageDiv.innerText = "✅ הנתונים תקינים, ההרשמה בוצעה בהצלחה!";
+    }
+
+
 });
 
 
 /* ===== פונקציות בדיקה ===== */
 function clearErrors(){
-    nameInput.classList.remove("error");
-    emailInput.classList.remove("error");
-    passwordInput.classList.remove("error");
-    samePassword.classList.remove("error");
-    birthDateInput.classList.remove("error");
-    termsInput.classList.remove("error");
+    messageDiv.innerText = "";
+    userError.innerText = "";
+    passError.innerText = "";
+    samePassError.innerText = "";
+    firstNameError.innerText = "";
+    lastNameError.innerText = "";
 
+}
+
+function checkUserName() {
+    if (nameInput.value.trim() === "") {
+        userError.innerText = "אנא מלא את שם המשתמש";
+        return false;
+    }
+    if(nameInput.value.length < 7 )
+    {
+        userError.innerText = "שם משתמש יכיל 7 תווים לפחות";
+        return false;
+    }
+    if (!/^[a-zA-Z0-9]+$/.test(nameInput.value)) {
+        userError.innerText = "שם משתמש יכיל אותיות באנגלית או מספרים בלבד ללא רווחים";
+        return false;
+    }
+    return true;
+}
+
+function checkPassword() {
+    if (passwordInput.value === ""){
+        passError.innerText = "אנא מלא את הסיסמה";
+        return false;
+    }
+    if (passwordInput.value.length < 6 || passwordInput.value.length > 12) {
+        passError.innerText = "הסיסמה חייבת להכיל בין 6 ל- 12 תווים";
+        return false;
+    }
+    if (!/^[a-zA-Z0-9!@#$%^&*]+$/.test(passwordInput.value)) {
+        passError.innerText = "הסיסמה חייבת להכיל רק אותיות באנגלית, תווים מיוחדים ומספרים";
+        return false;
+    }
+    if(!/[A-Z]/.test(passwordInput.value)){
+        passError.innerText = "הסיסמה חייבת להכיל לפחות אות גדולה אחת";
+        return false;
+    }
+    if (!/\d/.test(passwordInput.value)){
+        passError.innerText = "הסיסמה חייבת להכיל לפחות ספרה אחת";
+        return false;
+    }
+    if (!/[!@#$%^&*]/.test(passwordInput.value)){
+        passError.innerText = "הסיסמה חייבת להכיל לפחות תו מיוחד אחד";
+        return false;
+    }
+    return true;
+}
+
+
+function togglePassword(){
+    if (passwordInput.type === "password") {
+        passwordInput.type = "text";
+        toggleBtn.innerText = "הסתר";
+    }
+    else {
+        passwordInput.type = "password";
+        toggleBtn.innerText = "הצג";
+    }
+}
+
+function checkSamePassword(){
+    if (samePassword.value === "") {
+        samePassError.innerText = "אנא אמת את הסיסמה";
+        return false;
+    }
+    if (samePassword.value !== passwordInput.value){
+        samePassError.innerText = "הסיסמאות אינן תואמות";
+        return false;
+    }
+    return true;
 }
 
 function checkName() {
-    if (nameInput.value.trim() === "") {
-        messageDiv.innerText = "יש למלא את השם";
-        nameInput.classList.add("error");
+    if (firstName.value.trim() === "") {
+        firstNameError.innerText = "יש למלא את השם";
+        return false;
+    }
+    if (firstName.value.trim().length < 2) {
+        firstNameError.innerText = "השם חייב להכיל לפחות 2 תווים";
         return false;
     }
     return true;
 }
 
-
-function checkEmail() {
-    if (!emailInput.value.includes("@")||!emailInput.value.includes('.')) {
-        messageDiv.innerText = "האימייל לא חוקי";
-        emailInput.classList.add("error");
+function checkLastName() {
+    if (lastName.value.trim() === "") {
+        lastNameError.innerText = "יש למלא את שם המשפחה";
+        return false;
+    }
+    if (lastName.value.trim().length < 2) {
+        lastNameError.innerText = "שם המשפחה חייב להכיל לפחות 2 תווים";
         return false;
     }
     return true;
 }
 
-
-function checkPassword() {
-    let passwordPattern = /^(?=.*\d).{6,}$/;
-    if (!passwordPattern.test(passwordInput.value)) {
-        messageDiv.innerText = "הסיסמה חייבת להכיל לפחות 6 תווים וספרה אחת";
-        passwordInput.classList.add("error");
-        return false;
-    }
-    if (passwordInput.value.length < 6) {
-        messageDiv.innerText = "הסיסמה חייבת להכיל לפחות 6 תווים";
-        passwordInput.classList.add("error");
-        return false;
-    }
-    if(!/[a-z]/.test(passwordInput.value)){
-        messageDiv.innerText = "הסיסמה חייבת להכיל לפחות אות אחת קטנה";
-        passwordInput.classList.add("error");
-        return false;
-    }
-    return true;
-}
-function checkSamePassword(){
-    if (samePassword.value !== passwordInput.value){
-        messageDiv.innerText = "הסיסמאות אינן תואמות";
-        samePassword.classList.add("error");
-        return false;
-    }
-    return true;
-}
-function checkAge(){
-    const birthDateInput = document.getElementById("birthDate");
-    if(!birthDateInput.value){
-        messageDiv.innerText = "חובה להכניס גיל";
-        birthDateInput.classList.add("error");
-        return false;
-    }
-    let birthYear = new Date(birthDateInput.value).getFullYear();
-    let currentYear = new Date().getFullYear();
-    let age = currentYear - birthYear;
-    if (age < 13) {
-        messageDiv.innerText = "ההרשמה מותרת מגיל 13 ומעלה";
-        birthDateInput.classList.add("error");
-        return false;
-    }
-    return true;
-}
-
-function togglePassword(){
-    let passwordInput = document.getElementById("password");
-    if (passwordInput.type === "password") {
-        passwordInput.type = "text";
-    } else {
-        passwordInput.type = "password";
-    }
-
-}
-
-function agreementToTerms(){
-    if (!termsInput.checked) {
-        messageDiv.innerText = "חובה לאשר את תנאי השימוש";
-        termsInput.classList.add("error");
-        return false;
-    }
-    return true;
-}
+form.addEventListener("reset", function() {
+    clearErrors();
+    passwordInput.type = "password";
+    toggleBtn.innerText = "הצג";
+});
