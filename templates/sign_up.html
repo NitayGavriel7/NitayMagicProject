@@ -3,14 +3,50 @@
 <head>
     <meta charset="UTF-8">
     <title>Title</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='sign_up.css') }}">
+</head>
+<body>
     <a href="/">דף הבית</a>
     <a href="/magic_zone">מרחב הקסמים</a>
     <a href="/tutorials">סרטוני לימוד</a>
     <a href="/recommendations">המלצות</a>
     <a href="/login">כניסה</a>
-</head>
-<body>
-<h2>טופס הרשמה</h2>
 
+
+<h2>טופס הרשמה</h2>
+<form id="registerForm">
+    <label for="fullName">שם:</label>
+    <input type="text" id="fullName">
+
+
+    <label for="email">אימייל:</label>
+    <input type="text" id="email">
+
+
+    <label for="password">סיסמה:</label>
+    <input type="password" id="password">
+    <label for="chkbox"> הצג סיסמה </label>
+    <input type="checkbox" id="chkbox" onchange="togglePassword()">
+
+    <label for="samePassword">אישור סיסמה:</label>
+    <input type="password" id="samePassword">
+
+
+    <label for="birthDate">תאריך לידה:</label>
+    <input type="date" id="birthDate">
+
+    <label for="terms"> אני מאשר/ת את תנאי השימוש </label>
+    <input type="checkbox" id="terms">
+
+
+
+    <button type="submit">הרשמה</button>
+
+
+
+
+
+</form>
+<script src="{{ url_for('static', filename= 'sign_up.js') }}"></script>
 </body>
 </html>

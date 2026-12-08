@@ -26,5 +26,8 @@ def sign_up():
 def login():
     return render_template('login.html')
 
+def main():
+   app.run(port=int(os.environ.get('PORT', 80)))
+
 if __name__ == '__main__':
     app.run(debug=True)
