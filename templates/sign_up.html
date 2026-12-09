@@ -31,7 +31,10 @@
         </tr>
         <tr>
             <td><label for="samePassword">אימות סיסמה:</label></td>
-            <td><input type="password" id="samePassword"></td>
+            <td>
+                <input type="password" id="samePassword">
+                <button type="button" id="toggleSameBtn" onclick="toggleSamePassword()">הצג</button>
+            </td>
             <td><span id="samePassError" style="color: red;"></span></td>
         </tr>
         <tr>
@@ -43,6 +46,11 @@
             <td><label for="lastName">שם משפחה:</label></td>
             <td><input type="text" id="lastName"></td>
             <td><span id="lastNameError" style="color: red;"></span></td>
+        </tr>
+        <tr>
+            <td><label for="email">מייל:</label></td>
+            <td><input type="text" id="email"></td>
+            <td><span id="emailError" style="color: red;"></span></td>
         </tr>
     </table>
 

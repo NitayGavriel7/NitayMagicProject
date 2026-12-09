@@ -5,14 +5,17 @@ const passError = document.getElementById("passError");
 const samePassError = document.getElementById("samePassError");
 const firstNameError = document.getElementById("firstNameError");
 const lastNameError = document.getElementById("lastNameError");
+const emailError = document.getElementById("emailError");
 
 
-const nameInput = document.getElementById("username");
+const userNameInput = document.getElementById("username");
 const passwordInput = document.getElementById("password");
 const toggleBtn = document.getElementById("toggleBtn");
 const samePassword = document.getElementById("samePassword");
+const toggleSameBtn = document.getElementById("toggleSameBtn");
 const firstName = document.getElementById("firstName");
 const lastName = document.getElementById("lastName");
+const email = document.getElementById("email");
 
 
 form.addEventListener("submit", function(event) {
@@ -29,7 +32,8 @@ form.addEventListener("submit", function(event) {
     let isSamePassValid = checkSamePassword();
     let isFirstNameValid = checkName();
     let isLastNameValid = checkLastName();
-    if(isUserValid && isPassValid && isSamePassValid && isFirstNameValid && isLastNameValid){
+    let isEmailValid = checkEmail();
+    if(isUserValid && isPassValid && isSamePassValid && isFirstNameValid && isLastNameValid && isEmailValid){
         messageDiv.style.color = "green";
         messageDiv.innerText = "✅ הנתונים תקינים, ההרשמה בוצעה בהצלחה!";
 
@@ -47,20 +51,21 @@ function clearErrors(){
     samePassError.innerText = "";
     firstNameError.innerText = "";
     lastNameError.innerText = "";
+    emailError.innerText = "";
 
 }
 
 function checkUserName() {
-    if (nameInput.value.trim() === "") {
+    if (userNameInput.value.trim() === "") {
         userError.innerText = "אנא מלא את שם המשתמש";
         return false;
     }
-    if(nameInput.value.length < 7 )
+    if(userNameInput.value.length < 7 )
     {
         userError.innerText = "שם משתמש יכיל 7 תווים לפחות";
         return false;
     }
-    if (!/^[a-zA-Z0-9]+$/.test(nameInput.value)) {
+    if (!/^[a-zA-Z0-9]+$/.test(userNameInput.value)) {
         userError.innerText = "שם משתמש יכיל אותיות באנגלית או מספרים בלבד ללא רווחים";
         return false;
     }
@@ -119,6 +124,20 @@ function checkSamePassword(){
     return true;
 }
 
+
+function toggleSamePassword(){
+    if (samePassword.type === "password") {
+        samePassword.type = "text";
+        toggleSameBtn.innerText = "הסתר";
+    }
+    else {
+        samePassword.type = "password";
+        toggleSameBtn.innerText = "הצג";
+    }
+}
+
+
+
 function checkName() {
     if (firstName.value.trim() === "") {
         firstNameError.innerText = "יש למלא את השם";
@@ -143,8 +162,22 @@ function checkLastName() {
     return true;
 }
 
+function checkEmail() {
+    if (email.value === ""){
+        emailError.innerText = "אנא מלא כתובת מייל";
+        return false;
+    }
+    if (!/^[a-zA-Z0-9_-]+@[a-zA-Z0-9_-]+\.[a-zA-Z0-9_.-]+$/.test(email.value.trim())) {
+        emailError.innerText = "כתובת המייל לא תקינה";
+        return false;
+    }
+    return true;
+}
+
 form.addEventListener("reset", function() {
     clearErrors();
     passwordInput.type = "password";
     toggleBtn.innerText = "הצג";
+    samePassword.type = "password";
+    toggleSameBtn.innerText = "הצג";
 });
