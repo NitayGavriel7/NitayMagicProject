@@ -5,9 +5,13 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="a61de7a3-2ef4-42a0-9f3f-d5699c43670d" name="Changes" comment="כניסה והרשמה">
+      <change afterPath="$PROJECT_DIR$/static/images/card1.page1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/static/images/card2.page1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/static/images/card3.page1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/static/images/card4.page1.png" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/static/sign_up.js" beforeDir="false" afterPath="$PROJECT_DIR$/static/sign_up.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/templates/sign_up.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/sign_up.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/static/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/static/style.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/templates/home.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/home.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
