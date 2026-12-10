@@ -163,7 +163,7 @@ function checkLastName() {
 }
 
 function checkEmail() {
-    if (email.value === ""){
+    if (email.value.trim() === ""){
         emailError.innerText = "אנא מלא כתובת מייל";
         return false;
     }
