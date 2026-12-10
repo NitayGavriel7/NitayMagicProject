@@ -4,14 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a61de7a3-2ef4-42a0-9f3f-d5699c43670d" name="Changes" comment="דף הבית">
+    <list default="true" id="a61de7a3-2ef4-42a0-9f3f-d5699c43670d" name="Changes" comment="הרשמה וכניסה">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/static/images/card1.page1.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/static/images/card2.page1.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/static/images/card3.page1.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/static/images/card4.page1.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/static/sign_up.js" beforeDir="false" afterPath="$PROJECT_DIR$/static/sign_up.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/static/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/static/style.css" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/templates/home.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/home.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -193,7 +187,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796921448904</updated>
     </task>
-    <option name="localTasksCounter" value="10" />
+    <task id="LOCAL-00010" summary="הרשמה וכניסה">
+      <option name="closed" value="true" />
+      <created>1796929771291</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1796929771291</updated>
+    </task>
+    <option name="localTasksCounter" value="11" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -204,6 +206,7 @@
     <MESSAGE value="הוספת דפים" />
     <MESSAGE value="כניסה והרשמה" />
     <MESSAGE value="דף הבית" />
-    <option name="LAST_COMMIT_MESSAGE" value="דף הבית" />
+    <MESSAGE value="הרשמה וכניסה" />
+    <option name="LAST_COMMIT_MESSAGE" value="הרשמה וכניסה" />
   </component>
 </project>
