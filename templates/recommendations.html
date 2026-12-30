@@ -1,17 +1,11 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Title</title>
-</head>
-<body>
-    <a href="/">דף הבית</a>
-    <a href="/magic_zone">מרחב הקסמים</a>
-    <a href="/tutorials">סרטוני לימוד</a>
-    <a href="/sign_up">הרשמה</a>
-    <a href="/login">כניסה</a>
-
-
-<h1>המלצות</h1>
-</body>
-</html>
+{% extends "base.html" %}
+{% block title %}MindCode | המלצות{% endblock %}
+{% block head %}
+<link rel="stylesheet" href="{{ url_for('static', filename='recommendations.css') }}">
+{% endblock %}
+{% block content %}
+<section class="page-hero">
+    <h1 class="page-title">המלצות לקסמים</h1>
+    <p class="page-subtitle">התאמה אישית של הקסם המושלם עבורך</p>
+</section>
+{% endblock %}

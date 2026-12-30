@@ -5,11 +5,26 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="a61de7a3-2ef4-42a0-9f3f-d5699c43670d" name="Changes" comment="דף הבית">
-      <change afterPath="$PROJECT_DIR$/static/images/background.p1.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/static/images/background.sign_up.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/static/images/login_lock.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/static/images/magic_zone_bg.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/static/images/recommendations_bg.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/static/images/tutorials_bg.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/static/images/wizard_hat.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/static/login.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/static/magic_zone.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/static/recommendations.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/static/tutorials.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/templates/base.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/static/images/backgroundImage.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/static/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/static/style.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/static/log_reg.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/static/sign_up.css" beforeDir="false" afterPath="$PROJECT_DIR$/static/sign_up.css" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/templates/home.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/home.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/templates/login.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/login.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/templates/magic_zone.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/magic_zone.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/templates/recommendations.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/recommendations.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/templates/sign_up.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/sign_up.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/templates/tutorials.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/tutorials.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -19,9 +34,9 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="CSS File" />
-        <option value="HTML File" />
         <option value="JavaScript File" />
+        <option value="HTML File" />
+        <option value="CSS File" />
       </list>
     </option>
   </component>
@@ -208,7 +223,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796930440985</updated>
     </task>
-    <option name="localTasksCounter" value="12" />
+    <task id="LOCAL-00012" summary="דף הבית">
+      <option name="closed" value="true" />
+      <created>1797181051479</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1797181051479</updated>
+    </task>
+    <option name="localTasksCounter" value="13" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">

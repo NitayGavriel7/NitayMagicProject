@@ -1,43 +1,45 @@
-<!DOCTYPE html>
-<html dir="rtl" lang="he">
-<head>
-    <meta charset="UTF-8">
-    <title>כניסה לאתר</title>
-</head>
-<body>
-    <a href="/">דף הבית</a>
-    <a href="/magic_zone">מרחב הקסמים</a>
-    <a href="/tutorials">סרטוני לימוד</a>
-    <a href="/recommendations">המלצות</a>
-    <a href="/sign_up">הרשמה</a>
+{% extends "base.html" %}
+{% block title %}MindCode | כניסה{% endblock %}
+{% block head %}
+<link rel="stylesheet" href="{{ url_for('static', filename='login.css') }}">
+{% endblock %}
+{% block content %}
 
 
-<h1>כניסה לאתר</h1>
+<section class="login-page">
+    <div class="login-card">
 
-<form id="loginForm">
-    <table>
-        <tr>
-            <td><label for="username">שם משתמש:</label></td>
-            <td><input type="text" id="username"></td>
-            <td><span id="userError" style="color: red;"></span></td>
-        </tr>
-        <tr>
-            <td><label for="password">סיסמה:</label></td>
-            <td>
-                <input type="password" id="password">
-                <button type="button" id="toggleBtn" onclick="togglePassword()">הצג</button>
-            </td>
-            <td><span id="passError" style="color: red;"></span></td>
-        </tr>
-    </table>
+        <h1 class="login-title">התחברות ל-MindCode</h1>
+        <p class="login-subtitle">ברוכים השבים! היכנסו למתחם הקסמים האינטראקטיבי</p>
 
+        <form id="loginForm">
+            <div class="login-fields">
 
-    <button type="submit">Submit</button>
-    <button type="reset">Reset</button>
-    <div id="message"></div>
-    <p>עוד לא נרשמת? <a href="/sign_up">להרשמה לחץ כאן</a></p>
+                <div class="login-group">
+                    <label for="username">שם משתמש:</label>
+                    <input type="text" id="username" placeholder="הכנס שם משתמש">
+                    <span id="userError" class="field-error"></span>
+                </div>
 
-</form>
+                <div class="login-group">
+                    <label for="password">סיסמה:</label>
+                    <div class="login-input-wrap has-toggle">
+                        <input type="password" id="password" placeholder="הכנס סיסמה">
+                        <button type="button" id="toggleBtn" class="toggle-pass-btn" onclick="togglePassword()">הצג</button>
+                    </div>
+                    <span id="passError" class="field-error"></span>
+                </div>
+            </div>
+
+            <div class="login-actions">
+                <button type="submit" class="login-submit-btn">✨ התחברות למערכת</button>
+                <button type="reset" class="login-reset-btn">איפוס שדות</button>
+            </div>
+
+            <div id="message" class="login-message"></div>
+            <p class="login-switch">עדיין אין לך חשבון? <a href="/sign_up">הרשמה חינם</a></p>
+        </form>
+    </div>
+</section>
 <script src="{{ url_for('static', filename= 'log_reg.js') }}"></script>
-</body>
-</html>
+{% endblock %}

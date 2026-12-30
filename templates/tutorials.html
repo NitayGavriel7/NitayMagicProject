@@ -1,17 +1,12 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Title</title>
-</head>
-<body>
-    <a href="/">דף הבית</a>
-    <a href="/magic_zone">מרחב הקסמים</a>
-    <a href="/recommendations">המלצות</a>
-    <a href="/sign_up">הרשמה</a>
-    <a href="/login">כניסה</a>
+{% extends "base.html" %}
+{% block title %}MindCode | סרטוני לימוד{% endblock %}
+{% block head %}
+<link rel="stylesheet" href="{{ url_for('static', filename='tutorials.css') }}">
+{% endblock %}
+{% block content %}
+<section class="page-hero">
+    <h1 class="page-title">סרטוני לימוד</h1>
+    <p class="page-subtitle">לימוד קסמים, קוד ולוגיקה צעד אחרי צעד</p>
+</section>
 
-
-<h1>סרטוני לימוד</h1>
-</body>
-</html>
+{% endblock %}

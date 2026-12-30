@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}MindCode | עולם הקסמים{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    {% block head %}{% endblock %}
+</head>
+<body>
+<header class="navbar" dir="rtl">
+    <div class="navbar-container">
+
+        <a href="/" class="navbar-logo">MindCode</a>
+
+        <nav class="navbar-links">
+            <a href="/" class="nav-link {% if request.path == '/' %}active{% endif %}">דף הבית</a>
+            <a href="/magic_zone" class="nav-link {% if request.path == '/magic_zone' %}active{% endif %}">מרחב הקסמים</a>
+            <a href="/tutorials" class="nav-link {% if request.path == '/tutorials' %}active{% endif %}">סרטוני לימוד</a>
+            <a href="/recommendations" class="nav-link {% if request.path == '/recommendations' %}active{% endif %}">
+                <span class="nav-icon">🪄</span> המלצות
+            </a>
+        </nav>
+
+        <div class="navbar-auth">
+            <a href="/login" class="auth-link">כניסה</a>
+            <span class="auth-divider">/</span>
+            <a href="/sign_up" class="auth-link">הרשמה</a>
+        </div>
+
+    </div>
+</header>
+
+
+{% block content %}{% endblock %}
+<div class="site-footer">
+    <div class="footer-container">
+        <div class="footer-right">
+            <div class="footer-logo">MindCode</div>
+            <div class="footer-divider">|</div>
+            <div class="footer-tagline">קצת היגיון. הרבה קסם.</div>
+        </div>
+        <div class="footer-left">
+            <div class="footer-credit">כל הזכויות שמורות לניתאי גבריאל</div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

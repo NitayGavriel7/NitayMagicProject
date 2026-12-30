@@ -1,0 +1,259 @@
+.auth-page {
+    min-height: calc(100vh - 140px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 64px 20px 48px;
+    background:
+        linear-gradient(rgba(5, 10, 20, 0.35), rgba(5, 10, 20, 0.45)),
+        url("images/background.sign_up.jpeg") center / cover no-repeat;
+    font-family: 'Heebo', sans-serif;
+    direction: rtl;
+}
+
+/* כרטיס הזכוכית עם מסגרת גרדיאנט טורקיז -> סגול */
+.auth-card {
+    position: relative;
+    width: 100%;
+    max-width: 580px;
+    padding: 52px 36px 32px;
+    border-radius: 22px;
+    border: 1.5px solid transparent;
+    background:
+        linear-gradient(165deg, rgba(16, 26, 46, 0.90), rgba(10, 14, 28, 0.94)) padding-box,
+        linear-gradient(135deg, #22d3ee 0%, #38bdf8 30%, #818cf8 65%, #c084fc 100%) border-box;
+    box-shadow:
+        0 20px 55px rgba(0, 0, 0, 0.55),
+        0 0 30px rgba(34, 211, 238, 0.12),
+        0 0 35px rgba(192, 132, 252, 0.14);
+    backdrop-filter: blur(14px);
+    color: #f8fafc;
+    text-align: center;
+}
+
+
+
+.auth-card::before {
+    content: "";
+    position: absolute;
+    top: -62px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 112px;
+    height: 112px;
+    background: url("/static/images/wizard_hat.png") center / contain no-repeat;
+    pointer-events: none;
+    filter: drop-shadow(0 0 12px rgba(56, 189, 248, 0.55))
+            drop-shadow(0 0 20px rgba(192, 132, 252, 0.45));
+}
+
+.auth-title {
+    margin: 0 0 8px;
+    font-size: 2rem;
+    font-weight: 800;
+    color: #ffffff;
+}
+
+.auth-subtitle {
+    margin: 0 0 18px;
+    font-size: 0.95rem;
+    color: #cbd5e1;
+}
+
+/* פס היתרונות הקטן מתחת לכותרת */
+.auth-perks {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px 14px;
+    padding: 8px 16px;
+    margin-bottom: 24px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    font-size: 0.82rem;
+    color: #e2e8f0;
+}
+
+.auth-perks span::before {
+    content: "✦ ";
+    color: #c084fc;
+}
+
+/* גריד של 2 טורים לשדות */
+.auth-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px 16px;
+    text-align: right;
+    margin-bottom: 20px;
+}
+
+
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.form-group label {
+    font-size: 0.86rem;
+    color: #cbd5e1;
+    padding-right: 4px;
+}
+
+/* שדות קלט כהים */
+.input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 11px 14px;
+    border-radius: 10px;
+    border: 1px solid rgba(148, 163, 184, 0.35);
+    background: rgba(30, 41, 59, 0.65);
+    color: #f8fafc;
+    font-family: 'Heebo', sans-serif;
+    font-size: 0.95rem;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+    box-sizing: border-box;
+}
+
+.form-group input::placeholder {
+    color: #94a3b8;
+}
+
+.form-group input:focus {
+    border-color: #22d3ee;
+    background: rgba(30, 41, 59, 0.92);
+    box-shadow: 0 0 0 3px rgba(34, 211, 238, 0.18);
+}
+
+/* מקום לכפתור הצג/הסתר סיסמה בתוך השדה */
+.input-wrapper.has-toggle input {
+    padding-left: 58px;
+}
+
+.toggle-pass-btn {
+    position: absolute;
+    left: 8px;
+    background: rgba(56, 189, 248, 0.12);
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    color: #7dd3fc;
+    border-radius: 7px;
+    padding: 3px 9px;
+    font-size: 0.78rem;
+    font-family: 'Heebo', sans-serif;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+
+.toggle-pass-btn:hover {
+    background: rgba(56, 189, 248, 0.28);
+    color: #ffffff;
+}
+
+/* הודעות שגיאה */
+.field-error {
+    min-height: 16px;
+    font-size: 0.78rem;
+    color: #fb7185;
+    padding-right: 4px;
+}
+
+/* כפתורי שליחה ואיפוס */
+.auth-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 6px;
+}
+
+.auth-submit-btn {
+    width: 100%;
+    padding: 13px 20px;
+    border: none;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #22d3ee 0%, #60a5fa 45%, #a855f7 100%);
+    color: #ffffff;
+    font-family: 'Heebo', sans-serif;
+    font-size: 1.05rem;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow:
+        0 0 20px rgba(34, 211, 238, 0.35),
+        0 0 28px rgba(168, 85, 247, 0.3);
+    transition: transform 0.15s, box-shadow 0.2s, filter 0.2s;
+}
+
+.auth-submit-btn:hover {
+    transform: translateY(-1px);
+    filter: brightness(1.08);
+    box-shadow:
+        0 0 26px rgba(34, 211, 238, 0.5),
+        0 0 36px rgba(168, 85, 247, 0.45);
+}
+
+.auth-reset-btn {
+    width: 100%;
+    padding: 9px 16px;
+    border-radius: 999px;
+    border: 1px solid rgba(148, 163, 184, 0.35);
+    background: transparent;
+    color: #cbd5e1;
+    font-family: 'Heebo', sans-serif;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: border-color 0.2s, color 0.2s, background 0.2s;
+}
+
+.auth-reset-btn:hover {
+    border-color: #c084fc;
+    color: #ffffff;
+    background: rgba(192, 132, 252, 0.1);
+}
+
+/* הודעת הצלחה/סטטוס */
+.auth-message {
+    min-height: 20px;
+    margin-top: 12px;
+    font-size: 0.92rem;
+    font-weight: 600;
+}
+
+/* שורת קישור בתחתית הכרטיס */
+.auth-switch {
+    margin: 18px 0 0;
+    padding-top: 16px;
+    border-top: 1px solid rgba(148, 163, 184, 0.18);
+    font-size: 0.9rem;
+    color: #cbd5e1;
+}
+
+.auth-switch a {
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.auth-switch a:hover {
+    color: #e879f9;
+    text-decoration: underline;
+}
+
+/* התאמה למסך צר */
+@media (max-width: 600px) {
+    .auth-card {
+        padding: 48px 20px 26px;
+    }
+
+    .auth-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,69 +1,80 @@
-<!DOCTYPE html>
-<html dir="rtl" lang="he">
-<head>
-    <meta charset="UTF-8">
-    <title>הרשמה לאתר</title>
-</head>
-<body>
-    <a href="/">דף הבית</a>
-    <a href="/magic_zone">מרחב הקסמים</a>
-    <a href="/tutorials">סרטוני לימוד</a>
-    <a href="/recommendations">המלצות</a>
-    <a href="/login">כניסה</a>
+{% extends "base.html" %}
+{% block title %}MindCode | הרשמה{% endblock %}
+{% block head %}
+<link rel="stylesheet" href="{{ url_for('static', filename='sign_up.css') }}">
+{% endblock %}
+{% block content %}
 
 
-<h2>טופס הרשמה</h2>
-<form id="registerForm">
+<section class="auth-page">
+    <div class="auth-card">
 
-    <table>
-        <tr>
-            <td><label for="username">שם משתמש:</label></td>
-            <td><input type="text" id="username"></td>
-            <td><span id="userError" style="color: red;"></span></td>
-        </tr>
-        <tr>
-            <td><label for="password">סיסמה:</label></td>
-            <td>
-                <input type="password" id="password">
-                <button type="button" id="toggleBtn" onclick="togglePassword()">הצג</button>
-            </td>
-            <td><span id="passError" style="color: red;"></span></td>
-        </tr>
-        <tr>
-            <td><label for="samePassword">אימות סיסמה:</label></td>
-            <td>
-                <input type="password" id="samePassword">
-                <button type="button" id="toggleSameBtn" onclick="toggleSamePassword()">הצג</button>
-            </td>
-            <td><span id="samePassError" style="color: red;"></span></td>
-        </tr>
-        <tr>
-            <td><label for="firstName">שם פרטי:</label></td>
-            <td><input type="text" id="firstName"></td>
-            <td><span id="firstNameError" style="color: red;"></span></td>
-        </tr>
-        <tr>
-            <td><label for="lastName">שם משפחה:</label></td>
-            <td><input type="text" id="lastName"></td>
-            <td><span id="lastNameError" style="color: red;"></span></td>
-        </tr>
-        <tr>
-            <td><label for="email">מייל:</label></td>
-            <td><input type="text" id="email"></td>
-            <td><span id="emailError" style="color: red;"></span></td>
-        </tr>
-    </table>
+        <h2 class="auth-title">הרשמה ל-MindCode</h2>
+        <p class="auth-subtitle">פתחו חשבון והתחילו להפעיל קסמים בזמן אמת</p>
+
+        <div class="auth-perks">
+            <span>גישה מיידית למתחם</span>
+            <span>מעקב התקדמות</span>
+            <span>קבלת המלצות מותאמות</span>
+        </div>
+
+    <form id="registerForm">
+        <div class="auth-grid">
+
+            <div class="form-group">
+                <label for="username">שם משתמש:</label>
+                <input type="text" id="username">
+                <span id="userError" class="field-error"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="email">מייל:</label>
+                <input type="text" id="email">
+                <span id="emailError" class="field-error"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="firstName">שם פרטי:</label>
+                <input type="text" id="firstName">
+                <span id="firstNameError" class="field-error"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="lastName">שם משפחה:</label>
+                <input type="text" id="lastName">
+                <span id="lastNameError" class="field-error"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="password">סיסמה:</label>
+                <div class="input-wrapper has-toggle">
+                    <input type="password" id="password" placeholder="בחירת סיסמה">
+                    <button type="button" id="toggleBtn" class="toggle-pass-btn" onclick="togglePassword()">הצג</button>
+                </div>
+                <span id="passError" class="field-error"></span>
+            </div>
+
+        <div class="form-group">
+            <label for="samePassword">אימות סיסמה:</label>
+            <div class="input-wrapper has-toggle">
+                <input type="password" id="samePassword" placeholder="אישור סיסמה">
+                <button type="button" id="toggleSameBtn" class="toggle-pass-btn" onclick="toggleSamePassword()">הצג</button>
+            </div>
+            <span id="samePassError" class="field-error"></span>
+        </div>
+        </div>
+
+        <div class="auth-actions">
+            <button type="submit" class="auth-submit-btn">הרשמה ויצירת חשבון ✨</button>
+            <button type="reset" class="auth-reset-btn">איפוס שדות</button>
+        </div>
+
+        <div id="message" class="auth-message"></div>
+        <p class="auth-switch">נרשמת? <a href="/login">לכניסה לחץ כאן</a></p>
+    </form>
+    </div>
+</section>
 
 
-
-    <button type="submit">Submit</button>
-    <button type="reset">Reset</button>
-    <div id="message"></div>
-    <p>נרשמת ? <a href="/login">לכניסה לחץ כאן</a></p>
-
-
-
-</form>
 <script src="{{ url_for('static', filename= 'sign_up.js') }}"></script>
-</body>
-</html>
+{% endblock %}
