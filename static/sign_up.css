@@ -1,19 +1,28 @@
 .auth-page {
-    min-height: calc(100vh - 140px);
+    position: relative;
+    flex: 1;
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 64px 20px 48px;
-    background:
-        linear-gradient(rgba(5, 10, 20, 0.35), rgba(5, 10, 20, 0.45)),
-        url("images/background.sign_up.jpeg") center / cover no-repeat;
+    padding: 150px 20px 48px;
+    margin-top: -80px;
+    overflow: hidden;
     font-family: 'Heebo', sans-serif;
     direction: rtl;
 }
 
-/* כרטיס הזכוכית עם מסגרת גרדיאנט טורקיז -> סגול */
+.auth-page::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url("/static/images/background.sign_up.jpeg") center / cover no-repeat;
+    filter: brightness(1.2) saturate(1.1);
+    z-index: 0;
+}
+
 .auth-card {
     position: relative;
+    z-index: 1;
     width: 100%;
     max-width: 580px;
     padding: 52px 36px 32px;
@@ -29,9 +38,8 @@
     backdrop-filter: blur(14px);
     color: #f8fafc;
     text-align: center;
+    box-sizing: border-box;
 }
-
-
 
 .auth-card::before {
     content: "";
@@ -60,7 +68,6 @@
     color: #cbd5e1;
 }
 
-/* פס היתרונות הקטן מתחת לכותרת */
 .auth-perks {
     display: flex;
     flex-wrap: wrap;
@@ -81,7 +88,6 @@
     color: #c084fc;
 }
 
-/* גריד של 2 טורים לשדות */
 .auth-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -89,8 +95,6 @@
     text-align: right;
     margin-bottom: 20px;
 }
-
-
 
 .form-group {
     display: flex;
@@ -104,7 +108,6 @@
     padding-right: 4px;
 }
 
-/* שדות קלט כהים */
 .input-wrapper {
     position: relative;
     display: flex;
@@ -135,7 +138,6 @@
     box-shadow: 0 0 0 3px rgba(34, 211, 238, 0.18);
 }
 
-/* מקום לכפתור הצג/הסתר סיסמה בתוך השדה */
 .input-wrapper.has-toggle input {
     padding-left: 58px;
 }
@@ -159,7 +161,6 @@
     color: #ffffff;
 }
 
-/* הודעות שגיאה */
 .field-error {
     min-height: 16px;
     font-size: 0.78rem;
@@ -167,7 +168,6 @@
     padding-right: 4px;
 }
 
-/* כפתורי שליחה ואיפוס */
 .auth-actions {
     display: flex;
     flex-direction: column;
@@ -219,7 +219,6 @@
     background: rgba(192, 132, 252, 0.1);
 }
 
-/* הודעת הצלחה/סטטוס */
 .auth-message {
     min-height: 20px;
     margin-top: 12px;
@@ -227,7 +226,6 @@
     font-weight: 600;
 }
 
-/* שורת קישור בתחתית הכרטיס */
 .auth-switch {
     margin: 18px 0 0;
     padding-top: 16px;
@@ -247,7 +245,6 @@
     text-decoration: underline;
 }
 
-/* התאמה למסך צר */
 @media (max-width: 600px) {
     .auth-card {
         padding: 48px 20px 26px;

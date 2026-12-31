@@ -34,7 +34,7 @@ form.addEventListener("submit", function(event) {
     let isLastNameValid = checkLastName();
     let isEmailValid = checkEmail();
     if(isUserValid && isPassValid && isSamePassValid && isFirstNameValid && isLastNameValid && isEmailValid){
-        messageDiv.style.color = "green";
+        messageDiv.style.color = "#4ade80";
         messageDiv.innerText = "✅ הנתונים תקינים, ההרשמה בוצעה בהצלחה!";
 
     }

@@ -5,26 +5,17 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="a61de7a3-2ef4-42a0-9f3f-d5699c43670d" name="Changes" comment="דף הבית">
-      <change afterPath="$PROJECT_DIR$/static/images/background.sign_up.jpeg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/static/images/login_lock.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/static/images/magic_zone_bg.jpeg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/static/images/recommendations_bg.jpeg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/static/images/tutorials_bg.jpeg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/static/images/wizard_hat.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/static/login.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/static/magic_zone.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/static/recommendations.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/static/tutorials.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/templates/base.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/static/images/logo_wand.png" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/static/log_reg.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/static/images/magic_zone_bg.jpeg" beforeDir="false" afterPath="$PROJECT_DIR$/static/images/magic_zone_bg.jpeg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/static/log_reg.js" beforeDir="false" afterPath="$PROJECT_DIR$/static/log_reg.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/static/login.css" beforeDir="false" afterPath="$PROJECT_DIR$/static/login.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/static/magic_zone.css" beforeDir="false" afterPath="$PROJECT_DIR$/static/magic_zone.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/static/recommendations.css" beforeDir="false" afterPath="$PROJECT_DIR$/static/recommendations.css" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/static/sign_up.css" beforeDir="false" afterPath="$PROJECT_DIR$/static/sign_up.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/templates/home.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/home.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/templates/login.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/login.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/templates/magic_zone.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/magic_zone.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/templates/recommendations.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/recommendations.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/templates/sign_up.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/sign_up.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/templates/tutorials.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/tutorials.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/static/sign_up.js" beforeDir="false" afterPath="$PROJECT_DIR$/static/sign_up.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/static/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/static/style.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/static/tutorials.css" beforeDir="false" afterPath="$PROJECT_DIR$/static/tutorials.css" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />

@@ -21,7 +21,7 @@ form.addEventListener("submit", function(event) {
     let isUserValid = checkUserName();
     let isPassValid = checkPassword();
     if(isUserValid && isPassValid){
-        messageDiv.style.color = "green";
+        messageDiv.style.color = "#4ade80";
         messageDiv.innerText = "✅ הנתונים תקינים, הכניסה בוצעה בהצלחה!";
 
     }
